@@ -1,0 +1,7 @@
+mutation {
+  # The itemPath parameter should not include the Sitecore media library obsolete path
+  # The media item name should be included in the itemPath
+  uploadMedia(input: { itemPath: "Default Website/SitecoreXM_Test" }) {
+    presignedUploadUrl
+  }
+}

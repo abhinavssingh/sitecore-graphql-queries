@@ -1,0 +1,14 @@
+query {
+  item(path: "/sitecore/content/home", language: "en") {
+    id
+    name
+    displayName
+    children {
+      results {
+        id
+        name
+        displayName
+      }
+    }
+  }
+}

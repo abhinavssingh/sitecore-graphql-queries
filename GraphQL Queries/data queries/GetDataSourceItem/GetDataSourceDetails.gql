@@ -1,0 +1,38 @@
+query GetDatasource($datasourcePath: String!, $language: String!) {
+  item(path: $datasourcePath, language: $language) {
+    id
+    name
+    ... on CardDatasource {
+      introTitle {
+        value
+      }
+      text {
+        value
+      }
+      cards {
+        targetItems {
+          id
+          name
+          ... on CardTemplate {
+            introTitle {
+              value
+            }
+            text {
+              value
+            }
+            image {
+              value
+              src
+              alt
+            }
+            link {
+              text
+              url
+              target
+            }
+          }
+        }
+      }
+    }
+  }
+}

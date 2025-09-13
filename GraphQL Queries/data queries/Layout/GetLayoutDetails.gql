@@ -1,0 +1,15 @@
+# GraphQL Query to fetch layout details for a specific site
+# Replace "your-site-name" with the actual site name you want to query.
+query GetLayoutData($siteName: String!) {
+  layout(site: $siteName, routePath: "/", language: "en") {
+    item {
+      rendered
+    }
+  }
+}
+
+variables
+{
+  "siteName":  "your-site-name",
+  "language" :"en"
+}

@@ -1,0 +1,26 @@
+mutation {
+  createItemTemplate(
+    input: {
+      name: "Test Template through api"
+      parent: "{B29EE504-861C-492F-95A3-0D890B6FCA09}"
+      sections: {
+        name: "newSection"
+        fields: [
+          { name: "Field 1", type: "Single-Line Text" }
+          { name: "Field 2", type: "Rich Text" }
+        ]
+      }
+    }
+  ) {
+    itemTemplate {
+      templateId
+      name
+      ownFields {
+        nodes {
+          name
+          type
+        }
+      }
+    }
+  }
+}

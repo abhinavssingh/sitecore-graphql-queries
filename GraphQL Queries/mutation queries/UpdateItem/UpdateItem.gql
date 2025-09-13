@@ -1,0 +1,26 @@
+mutation {
+  updateItem(
+    input: {
+      fields: [
+        { name: "Title", value: "Welcome to Sitecore Updated", reset: false }
+        { name: "Text", value: "Welcome to Sitecore Updated", reset: false }
+      ]
+      database: "master"
+      itemId: "{7777C946-C705-4999-8BF3-653303E8AAC9}"
+      language: "en"
+      path: "/sitecore/content/Home/Sitecore Authoring and Management API"
+      version: 1
+    }
+  ) {
+    item {
+      name
+      itemId
+      fields(ownFields: true) {
+        nodes {
+          name
+          value
+        }
+      }
+    }
+  }
+}
